@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  /* background-color: #f0f4f8; */
+  background-color: rgb(209, 208, 208);
+}
+.contanier {
+  width: 80%;
+  /* width: 500px;
+  height: 500px; */
+  /* background-color: red; */
+  margin: auto;
+}
+.contanier .section {
+  background-color: navy;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+.section h1 {
+  font-family: sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+}
+.section p {
+  font-family: sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: rgb(148, 148, 242);
+}
+/* #mylinks a {
+  color: white;
+  padding: 0 8px;
+  font-size: 18px;
+  text-decoration: none;
+} */
+#mylinks {
+  margin-top: 16px;
+}
+
+#mylinks a {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.14);
+  color: white;
+  text-decoration: none;
+  padding: 6px 14px;
+  margin-inline: 5px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+.about-me {
+  background-color: #f5f5f5;
+  /* background-color: blueviolet; */
+  padding-left: 10px;
+  border-radius: 20px;
+}
+h2 {
+  font-family: sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: navy;
+  padding-top: 15px;
+}
+.profile .image {
+  float: left;
+  width: 20%;
+}
+.profile .image img {
+  width: 100%;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+.about-me .info {
+  float: left;
+  width: 70%;
+  margin-left: 30px;
+  margin-top: 50px;
+  padding-bottom: 5px;
+}
+.clear-fix {
+  clear: both;
+}
+button {
+  border: solid;
+  padding: 10px;
+  border-radius: 30px;
+  background-color: navy;
+  color: white;
+}
+.myskills {
+  background-color: #f5f5f5;
+  /* background-color: blueviolet; */
+  padding-left: 10px;
+  padding-bottom: 10px;
+  border-radius: 20px;
+}
+
+.using {
+  width: 23%;
+  height: 170px;
+  background-color: rgb(130, 201, 231, 0.14);
+  float: left;
+  padding: 10px;
+  border: 10px solid transparent;
+  border-radius: 20px;
+  margin-left: 20px;
+}
+.myexperiance {
+  background-color: #f5f5f5;
+  /* background-color: blueviolet; */
+  padding-left: 10px;
+  border-radius: 20px;
+}
+.myexperiance span {
+  font-family: sans-serif;
+  stop-color: black;
+  font-weight: 900;
+}
+.myexperiance .tech-image {
+  float: left;
+  width: 25%;
+  padding-left: 25px;
+  margin-left: 30px;
+}
+.myexperiance .tech-image img {
+  width: 40%;
+}
+.card {
+  background-color: rgb(130, 201, 231, 0.14);
+  padding: 10px;
+  border: 10px solid transparent;
+  border-radius: 20px;
+  margin: 20px;
+  border-left: 5px solid navy;
+}
+
+.mycontact {
+  background-color: navy;
+  padding-left: 15px;
+  padding-bottom: 15px;
+  border: 10px;
+  border-radius: 20px;
+}
+#contact-me h2 {
+  color: white;
+}
+#contact-me p {
+  color: white;
+}
+#contact-me a {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.14);
+  color: white;
+  text-decoration: none;
+  padding: 6px 14px;
+  margin-inline: 5px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+#end-section .myend {
+  background-color: rgb(0, 0, 68);
+  border: 10px;
+  border-radius: 20px;
+  padding: 40px;
+  margin: 20px 0;
+}
+#end-section .myend h2 {
+  text-align: center;
+  color: whitesmoke;
+}
+#end-section .myend span {
+  color: rgb(107, 176, 179);
+}
